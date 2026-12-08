@@ -56,12 +56,12 @@ local BOMB_ICON_TEX = toTex(BOMB_ICON_ID)
 
 local TAB_ICON_IDS = {
 	Combat = "74283638796779",
-	Visuals = "116590604972668",
-	["Auto Farm"] = "92417922054847",
+	Visuals = "77462772044843",
+	["Auto Farm"] = "91779487416603",
 	Movement = "74526519236833",
-	Teleport = "79653005077610",
-	Buttons = "116590604972668",
-	Troll = "77462772044843",
+	Teleport = "116590604972668",
+	Buttons = "92417922054847",
+	Troll = "79653005077610",
 }
 
 local WHITE_OUTLINE = Color3.fromRGB(255, 255, 255)
